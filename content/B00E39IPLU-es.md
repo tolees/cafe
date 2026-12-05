@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Capacidad para 6 tazas de café - 200 ml
-- Mango fabricado en baquelita termo-resistente con formato ergonómico
 - Apta para todo tipo de encimeras, excepto inducción
 - Acabado Esmaltado brillo
+- Capacidad para 6 tazas de café - 200 ml
+- Mango fabricado en baquelita termo-resistente con formato ergonómico
 - Exterior súper resistente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

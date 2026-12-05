@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nespresso De Longhi Citiz EN167.W - Cafetera monodosis de cápsulas Nespresso compacta 19 bares apagado automático color blanco'
-date: 2026-12-02 18:51:58
+date: 2026-12-04 20:02:22
 image: 'https://m.media-amazon.com/images/I/31wGYWzl92L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ITGGKBY/?tag=tolees-21'
 descuento: '29.05'
-average: '142.68454545454543'
+average: '140.27153846153843'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 50 cápsulas por caja
-- Perfil aromático: tostado y cacao
-- Una mezcla intensa de cafés de Latinoamérica y África con un toque de cacao
 - Tamaño de taza recomendado: Ristretto
+- Una mezcla intensa de cafés de Latinoamérica y África con un toque de cacao
 - Intensidad 8
+- Perfil aromático: tostado y cacao
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09KM9QN42{{</world>}}

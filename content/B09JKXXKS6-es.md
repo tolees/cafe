@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Nespresso Professional Classics Ristretto Intensivo
 - Marca: Nespresso
-- Paquete de 50 unidades
 - Tipo de producto: CAFÉ
+- Paquete de 50 unidades
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09JKXXKS6{{</world>}}

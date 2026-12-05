@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Paquete de bienvenida con 14 cápsulas Nespresso de sabores individuales
 - Espumador de leche aeroccino integrado para preparar capuchino cremoso
 - Preferencias: 40 ml para espresso y 110 ml para Lungo
-- FLOW STOP: cantidad de café programable
 - Botones de marcación directa para café expreso y lungo
+- FLOW STOP: cantidad de café programable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01ITICQR4{{</world>}}

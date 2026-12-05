@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L OR Cápsulas de Café Ristretto | Intensidad 11 | 40 Cápsulas Compatibles Nespresso'
-date: 2026-10-15 01:19:29
+date: 2026-12-04 14:34:54
 image: 'https://m.media-amazon.com/images/I/51oh13-kY6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07C2NJ2BJ/?tag=tolees-21'
 descuento: '11.93'
-average: '13.8205263157894'
+average: '13.81599999999993'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

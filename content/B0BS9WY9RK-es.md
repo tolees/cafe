@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Apto para espresso o bebida a base de café
 - Hecho de ingredientes naturales
+- Con un sabor fuerte y tostado
 - El producto es 100% bio
 - Mantener en un lugar fresco y seco
-- Con un sabor fuerte y tostado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BS9WY9RK{{</world>}}

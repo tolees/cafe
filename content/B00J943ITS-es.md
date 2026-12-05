@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Café listo en poco tiempo
-- Protección contra el encendido sin agua
-- Dispone de filtro permanente
 - Indicador de estado
 - Desconexión automática
+- Dispone de filtro permanente
+- Protección contra el encendido sin agua
+- Café listo en poco tiempo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00J943ITS{{</world>}}
