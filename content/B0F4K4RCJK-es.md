@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L OR Espresso Café Colombia | 50 Cápsulas | Intensidad 8 Compatible con máquinas Nespresso'
-date: 2026-12-16 07:41:52
+date: 2026-12-18 11:07:07
 image: 'https://m.media-amazon.com/images/I/41bbn4U6dML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F4K4RCJK/?tag=tolees-21'
 descuento: '23.24'
-average: '14.703137254901961'
+average: '14.669433962264153'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

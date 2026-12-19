@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NESCAFÉ Dolce Gusto Ristretto Ardenza 90 cápsulas 3x30 585 g | Ristretto intensidad 11 tueste natural selección de café arábica y robusta notas especiadas y de pimienta'
-date: 2026-12-14 08:50:25
+date: 2026-12-18 12:34:58
 image: 'https://m.media-amazon.com/images/I/4176meFeRTL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07H4L79WD/?tag=tolees-21'
 descuento: '30.48'
-average: '21.940828025477671'
+average: '21.900691823899336'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

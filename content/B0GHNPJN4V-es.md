@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Cápsulas hechas con al menos 80% de aluminio reciclado
 - Café 100% Arábica, de tueste suave
-- Prepáralo en casa como a ti te gusta
 - Cápsulas compatibles con máquina Nespresso
+- Prepáralo en casa como a ti te gusta
 - STARBUCKS Café Aromatizado Pack Variado de Nespresso, 60 Cápsulas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

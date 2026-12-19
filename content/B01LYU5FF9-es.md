@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Marcilla Gran Aroma Café Molido Natural | 250 g | Intensidad 8 Para Cafetera Italiana de Filtro o Pistón'
-date: 2026-12-12 00:58:06
+date: 2026-12-18 22:17:24
 image: 'https://m.media-amazon.com/images/I/41+3OvSpXDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01LYU5FF9/?tag=tolees-21'
 descuento: '36.53'
-average: '3.2746666666666662'
+average: '3.066666666666666'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Fácil y rápido de preparar
 - Perfil equilibrado en intensidad, cuerpo redondo y persistencia en el paladar
 - Notas aromaticas tostadas
 - Café de tueste natural superior
-- Fácil y rápido de preparar
 - Una vez abierto conservar en un recipiente hermético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

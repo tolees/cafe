@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Una mezcla intensa de cafés de Latinoamérica y África con un toque de cacao
-- Tamaño de taza recomendado: Ristretto
-- Intensidad 8
 - Perfil aromático: tostado y cacao
+- Tamaño de taza recomendado: Ristretto
+- Una mezcla intensa de cafés de Latinoamérica y África con un toque de cacao
+- Intensidad 8
 - 50 cápsulas por caja
 
 [🛒 Visítala!!!]({{< param buyurl >}})
