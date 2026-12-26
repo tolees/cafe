@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Visite nuestra BRAND STORE para descubrir toda la selección NOTE DESPRESSO: enlace directo debajo del título del producto
-- Exclusivamente Compatibles con cafeteras de cápsulas NESCAFÉ* DOLCE GUSTO* (* No registrado en Amazon EU S.a.r.l.)
-- Dosis recomendada de agua 150 ml
 - Práctico paquete de 48 cápsulas
-- El delicioso sabor y aroma del té al limón en una pequeña cápsula de 12 gramos
+- Dosis recomendada de agua 150 ml
+- Exclusivamente Compatibles con cafeteras de cápsulas NESCAFÉ* DOLCE GUSTO* (* No registrado en Amazon EU S.a.r.l.)
+- Visite nuestra BRAND STORE para descubrir toda la selección NOTE DESPRESSO: enlace directo debajo del título del producto
 - Hechos en Italia
+- El delicioso sabor y aroma del té al limón en una pequeña cápsula de 12 gramos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WS7TK9X{{</world>}}

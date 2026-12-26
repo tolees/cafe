@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Recipiente en cristal borosilicato
 - Para usar con café molido
 - Recipiente en cristal borosilicato
+- Para usar con café molido
+- Capacidad: para 3 tazas
 - Fabricación en Europa
 - Presentación: caja individual/regalo
-- Para usar con café molido
-- Recipiente en cristal borosilicato
-- Capacidad: para 3 tazas
 - Capacidad: para 3 tazas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

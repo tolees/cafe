@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'STANLEY 1913 Cafe To-Go Travel Mug 0.23L - Shale | Mantiene 3 Horas Caliente - 4 Horas Frío - Sin BPA - Antifugas y Apilable - Apta Para Lavavajillas - Taza Café Para Llevar'
-date: 2026-11-21 04:23:31
+date: 2026-12-25 10:33:22
 image: 'https://m.media-amazon.com/images/I/31D5HzCrWOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F32QSJRG/?tag=tolees-21'
 descuento: '30.00'
-average: '21.544999999999998'
+average: '20.896666666666665'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
