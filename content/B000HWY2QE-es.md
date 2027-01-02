@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Altura: 205 mm; Profundidad: 125 mm
-- Apto para cocina de inducción
-- Color: Acero inoxidable
-- Tipo de café : Manuel ; Tipo de entrada de café: Café molido; Tipos de bebidas : café espresso
 - Diseño de caso: Autónoma
+- Color: Acero inoxidable
+- Apto para cocina de inducción
+- Tipo de café : Manuel ; Tipo de entrada de café: Café molido; Tipos de bebidas : café espresso
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B000HWY2QE{{</world>}}

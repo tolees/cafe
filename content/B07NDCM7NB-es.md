@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Diseño compacto, prepara una jarra completa en 7 minutos
-- Filtro permanente lavable, desconexión automática, sistema antigoteo al extraer la jarra
+- Indicador de nivel de agua exterior con indicador de cantidad de llenado, interruptor de encendido/apagado con luz de control, capacidad de 5 tazas (0,625 l)
 - Superficie de acero inoxidable cepillado de buena calidad con aplicaciones de plástico, 650 W.
 - Jarra de cristal de buena calidad con tapa desmontable y marca de cantidad, placa calentadora y soporte de filtro extraíble
-- Indicador de nivel de agua exterior con indicador de cantidad de llenado, interruptor de encendido/apagado con luz de control, capacidad de 5 tazas (0,625 l)
+- Filtro permanente lavable, desconexión automática, sistema antigoteo al extraer la jarra
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07NDCM7NB{{</world>}}

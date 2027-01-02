@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'De Longhi Nescafé Dolce Gusto Piccolo XL - Cafetera de Cápsulas EDG220.BGY | Cafetera de Cápsulas Manual con 3 Packs de Café Más de 40 Bebidas Frías y Calientes 15 Bares Depósito 1 2 L Gris'
-date: 2026-11-29 19:37:25
+date: 2027-01-01 10:51:42
 image: 'https://m.media-amazon.com/images/I/413Dx+57u0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

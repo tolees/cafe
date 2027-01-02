@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Café de tueste natural superior
-- Notas aromaticas tostadas
-- Fácil y rápido de preparar
 - Una vez abierto conservar en un recipiente hermético
 - Perfil equilibrado en intensidad, cuerpo redondo y persistencia en el paladar
+- Fácil y rápido de preparar
+- Notas aromaticas tostadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D1CST2K3{{</world>}}
